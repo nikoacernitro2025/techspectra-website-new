@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Pizzeria: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400..700&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#D92B1C;color:#FFF3DF;font-family:Rubik,sans-serif}
+.logo{font:400 28px "Lilita One",sans-serif}.cta{background:#FFF3DF;color:#B01A0D;border-radius:12px;padding:13px 22px;font-weight:700}
+.hero{position:relative;height:min(800px,92vh);overflow:hidden;padding:10px 48px}
+h1{font:400 clamp(5rem,18vw,17rem)/.84 "Lilita One",sans-serif;letter-spacing:-.03em;text-align:center;width:100%}
+.piz{position:absolute;left:50%;bottom:-430px;width:900px;translate:-50% 0;filter:drop-shadow(0 -10px 40px rgba(70,5,0,.45));animation:sp 60s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.piz g[data-top]{transition:opacity .25s}.piz g[data-top]:not(.on){opacity:0}.piz .on>*{animation:fa .5s cubic-bezier(.2,1.5,.4,1) both}@keyframes fa{from{scale:2.4;opacity:0}}.piz g[data-top]>*{transform-box:fill-box;transform-origin:50% 50%}
+.hero p{position:absolute;left:48px;bottom:44px;font-size:20px;max-width:10em;font-weight:500}
+.ig{position:absolute;right:48px;bottom:44px;display:grid;gap:8px}.ig button{padding:12px 20px;border-radius:12px;background:#A81A0E;font-weight:700;text-align:left}.ig button[aria-pressed=true]{background:#FFC531;color:#5A0E04}
+.nm2{background:#FFC531;color:#5A0E04;padding:64px 48px;text-align:center}.nm2 h2{font:400 clamp(2.6rem,6.4vw,6rem)/.95 "Lilita One",sans-serif}.nm2 button{margin-top:26px;background:#5A0E04;color:#fff;border-radius:14px;padding:17px 30px;font-weight:700;font-size:19px}
+.foot{background:#5A0E04}.foot h2{font:400 clamp(2.2rem,4.4vw,4rem)/1 "Lilita One",sans-serif}
+@media(max-width:760px){.hero{height:660px;padding:10px 20px}.piz{width:620px;bottom:-150px}.hero p{position:static;max-width:none;text-align:center;margin-top:12px}.ig{left:16px;right:16px;bottom:16px;grid-template-columns:1fr 1fr}.ig button{text-align:center}}
+.top{position:relative;z-index:5;display:flex;align-items:center;gap:10px;padding:22px 40px;font-weight:700}.top p{margin-right:auto;background:#2F8A3C;color:#fff;padding:12px 18px;border-radius:6px;transform:rotate(-3deg);line-height:1.2;box-shadow:0 8px 0 -3px #1D6328}.top a{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:#FFC531;color:#5A0E04;border:5px dashed #D92B1C;transition:transform .4s cubic-bezier(.2,1.5,.4,1)}.top a:hover{transform:rotate(-14deg) scale(1.1)}
+.ig{right:auto!important;left:48px!important;grid-template-columns:1fr!important}.hero>p{position:static!important;max-width:none!important;text-align:center;margin-top:14px}.piz{bottom:auto!important;top:calc(clamp(5rem,18vw,17rem)*.84 + 76px)}.hero{height:min(800px,calc(100vh - 136px))!important}
+.end{background:#5A0E04;padding:56px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.end p{font:400 clamp(1.7rem,3.4vw,2.9rem)/1.05 "Lilita One",sans-serif;max-width:16em}.end button{background:#D92B1C;padding:20px 30px;border-radius:6px;font-weight:700;font-size:19px;transform:rotate(2deg)}
+@media(max-width:760px){.top{padding:16px 14px;gap:4px;font-size:14px}.top a{width:68px;height:68px;border-width:3px}.top p{padding:9px 12px}.ig{left:16px!important;right:16px!important;grid-template-columns:1fr 1fr!important}.piz{top:210px}.hero{height:620px!important}.end{padding:40px 20px}}
+  </style>
+</head>
+<body data-nome="Pummarò" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=pizzeria">Ne voglio uno mio</a></div>
+<header class="top"><p>Forno acceso<br><b>18:30 - 23:30</b></p><a href="#or">Pizze</a><a href="#or">Fritti</a><a href="#or">Asporto</a></header>
+<main><section class="hero"><h1 class="nm" data-n data-fit="1"></h1><svg class="piz" viewBox="-450 -450 900 900" aria-hidden="true"></svg><p>Pizza al forno a legna a <span data-c></span>. Scegli tu cosa metterci.</p><div class="ig" role="group" aria-label="Ingredienti"><button aria-pressed="true" data-o="0">Mozzarella</button><button aria-pressed="true" data-o="1">Basilico</button><button aria-pressed="false" data-o="2">Salame</button><button aria-pressed="false" data-o="3">Olive</button></div></section>
+<section class="nm2" id="or" aria-live="polite"><h2>La tua è una <span data-t>Margherita</span></h2><button data-say="Ordine ricevuto: pronta tra 15 minuti">Ordinala da asporto</button></section></main>
+<footer class="end"><p>Siamo in centro a <span data-c></span>, aperti tutte le sere.</p><button data-say="Qui parte la chiamata alla pizzeria">Chiama la pizzeria</button></footer>
+<script src="base.js"></script>
+<script>
+const z=$(".piz");const blob=(r,w,f,n=90)=>{let d="";for(let k=0;k<n;k++){const a=k/n*6.2832,R=r+Math.sin(a*7)*w+Math.sin(a*13+1)*w*.6;d+=(k?"L":"M")+(Math.cos(a)*R).toFixed(1)+" "+(Math.sin(a)*R).toFixed(1)}S("path",{d:d+"Z",fill:f},z)};
+blob(432,8,"#C9782B");blob(424,8,"#EDB262");for(let i=0;i<34;i++){const a=rnd()*6.28,R=386+rnd()*28;S("ellipse",{cx:Math.cos(a)*R,cy:Math.sin(a)*R,rx:9+rnd()*16,ry:6+rnd()*8,fill:rnd()>.4?"#8E4A17":"#5E2B0C",opacity:.75},z)}blob(362,9,"#B3200F");blob(350,9,"#D8371D");
+const G=[0,1,2,3].map(()=>S("g",{"data-top":""},z)),put=(g,n,mk,m)=>{for(let i=0;i<n;i++){const a=i*2.4+m,R=Math.sqrt((i+.6)/n)*300;const e=mk(Math.cos(a)*R,Math.sin(a)*R,G[g]);e.style.animationDelay=i*18+"ms"}};
+put(0,17,(x,y,g)=>{const e=S("g",{},g);S("ellipse",{cx:x,cy:y,rx:44+rnd()*20,ry:34+rnd()*14,fill:"#FFF3DF"},e);S("ellipse",{cx:x-8,cy:y-6,rx:20,ry:13,fill:"#fff"},e);return e},0);
+put(1,11,(x,y,g)=>{const e=S("g",{},g),h=S("g",{transform:`translate(${x} ${y}) rotate(${rnd()*360})`},e);S("path",{d:"M-44 0C-22 -30 22 -30 44 0C22 30 -22 30 -44 0Z",fill:"#2E8B3D"},h);S("path",{d:"M-40 0H40",stroke:"#8FD08A","stroke-width":3},h);return e},1.1);
+put(2,13,(x,y,g)=>{const e=S("g",{},g);S("circle",{cx:x,cy:y,r:38,fill:"#8E1B12"},e);S("circle",{cx:x,cy:y,r:32,fill:"#C4402E"},e);[[-12,-8],[10,-14],[14,10],[-8,14]].forEach(([a,b])=>S("circle",{cx:x+a,cy:y+b,r:4,fill:"#F2B8A0"},e));return e},2);
+put(3,16,(x,y,g)=>S("circle",{cx:x,cy:y,r:13,fill:"none",stroke:"#231A2E","stroke-width":13},g),2.9);
+const st=[1,1,0,0],N=()=>{const k=st.join("");return{"1100":"Margherita","1110":"Diavola gentile","1010":"Diavola","0000":"Rossa, e basta","1000":"Bianca di latte","1101":"Margherita con olive","0100":"Marinara al basilico","1111":"Completa"}[k]||"Come vuoi tu"};
+const dr=()=>{G.forEach((g,i)=>g.classList.toggle("on",!!st[i]));$("[data-t]").textContent=N()};dr();$$("[data-o]").forEach(b=>b.addEventListener("click",()=>{const i=b.dataset.o;st[i]^=1;b.setAttribute("aria-pressed",String(!!st[i]));dr()}));
+</script>
+</body>
+</html>

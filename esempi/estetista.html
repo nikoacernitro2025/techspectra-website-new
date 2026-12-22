@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Estetista: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gantari:wght@400..700&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#E7A48C;color:#3C160E;font-family:Gantari,sans-serif}
+.hero{position:relative;height:min(860px,96vh);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;transition:opacity 1.2s}.hero canvas:first-child{opacity:.2;pointer-events:none}
+.side{position:absolute;left:48px;top:44px;bottom:96px;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none;width:calc(100% - 96px)}
+.side a,.side button{pointer-events:auto}
+.side ul{display:grid;gap:4px;font-size:21px;font-weight:600}.side ul a:hover{padding-left:10px}.side ul a{transition:padding .3s}
+h1{font:400 clamp(5rem,19vw,17rem)/.8 "Bagel Fat One",sans-serif;letter-spacing:-.045em;width:100%;color:#3C160E}
+.side p{font-size:21px;max-width:19em;font-weight:500}
+.lo{display:flex;justify-content:space-between;align-items:end;gap:30px}
+.lo button{width:150px;height:150px;border-radius:50%;background:#3C160E;color:#FFF3EA;font-weight:600;font-size:18px;line-height:1.15;flex:none;transition:transform .4s cubic-bezier(.2,1.5,.4,1)}.lo button:hover{transform:scale(1.08) rotate(-6deg)}
+.tm{background:#FFF3EA;border-radius:60px 60px 0 0;margin-top:-50px;position:relative;padding:80px 48px;display:grid;grid-template-columns:auto 1fr;gap:72px;align-items:center}
+.dial{position:relative;width:360px;height:360px;touch-action:none;cursor:pointer}.dial svg{width:100%}.dial output{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:400 74px/.9 "Bagel Fat One",sans-serif;pointer-events:none}.dial small{font:600 18px Gantari,sans-serif}
+.tm h2{font:400 clamp(2.2rem,4vw,3.6rem)/1 "Bagel Fat One",sans-serif;letter-spacing:-.02em}
+.tm li{display:flex;justify-content:space-between;padding:16px 0;border-bottom:2px solid #F0CDBC;font-size:21px;font-weight:600;transition:opacity .3s}.tm li span{font-weight:500;color:#8A4A38}.tm li.no{opacity:.28}
+.tm input{accent-color:#C75B3B;margin-top:16px}
+.end{background:#3C160E;color:#FFF3EA;padding:44px 48px;font-size:20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.hero{height:680px}.side{left:20px;width:calc(100% - 40px);top:26px;bottom:76px}.side p{font-size:18px}.lo button{width:112px;height:112px;font-size:15px}.tm{grid-template-columns:1fr;padding:50px 20px;gap:30px;border-radius:40px 40px 0 0}.dial{width:280px;height:280px;margin:auto}.end{padding:32px 20px}}
+  </style>
+</head>
+<body data-nome="Pelle" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=estetista">Ne voglio uno mio</a></div>
+<main><section class="hero"><canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><div class="side"><ul><li><a href="#t">Viso</a></li><li><a href="#t">Corpo</a></li><li><a href="#t">Mani e piedi</a></li></ul><div><h1 class="nm" data-n data-fit="2"></h1><div class="lo" style="margin-top:34px"><p>Centro estetico a <span data-c></span>. Passa il dito sullo schermo e stendi la crema.</p><button data-say="Richiesta inviata: ti proponiamo un orario">Prenota<br>un'ora</button></div></div></div></section>
+<section class="tm" id="t"><div class="dial"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="88" fill="none" stroke="#F0CDBC" stroke-width="18"/><circle data-arc cx="100" cy="100" r="88" fill="none" stroke="#C75B3B" stroke-width="18" stroke-linecap="round" pathLength="120" stroke-dasharray="60 200" transform="rotate(-90 100 100)"/><circle data-kn cx="100" cy="12" r="13" fill="#3C160E"/></svg><output><span data-t></span><small>minuti</small></output></div><div><h2>Quanto tempo hai?</h2><input type="range" min="15" max="115" step="5" value="60" aria-label="Minuti a disposizione"><ul data-l><li data-min="15">Sopracciglia<span>15 min</span></li><li data-min="30">Manicure<span>30 min</span></li><li data-min="50">Pulizia del viso<span>50 min</span></li><li data-min="60">Massaggio rilassante<span>60 min</span></li><li data-min="110">Viso e massaggio<span>110 min</span></li></ul></div></section></main>
+<footer class="end"><span>In centro a <span data-c></span></span><span>Martedì a sabato 9-19, su appuntamento</span><button data-say="Qui si apre la chat con il centro">Scrivici</button></footer>
+<script src="base.js"></script>
+<script>
+const [sh,cv]=$$(".hero canvas"),g=cv.getContext("2d"),gs=sh.getContext("2d"),C=["#FFF8F1","#FFFDFA","#F9E4D5","#F4D8C6","#FFFFFF","#FFF1E6"],br=[];
+// Pennello tondo: ogni setola ha un posto fisso, quindi il tratto non si torce mai, nemmeno tornando indietro di scatto.
+for(let i=0;i<96;i++){const r=Math.sqrt((i+.5)/96)*.44,a=i*2.4;br.push({x:Math.cos(a)*r,y:Math.sin(a)*r,c:C[Math.floor(rnd()*6)],w:.075+rnd()*.05})}
+const lay=()=>{const D=Math.min(2,devicePixelRatio||1);[[sh,gs],[cv,g]].forEach(([c,x])=>{c.width=c.clientWidth*D;c.height=c.clientHeight*D;x.setTransform(D,0,0,D,0,0);x.lineCap=x.lineJoin="round"});gs.strokeStyle="#7A3018"};
+const line=(x,w,k,p,q,ox,oy)=>{x.lineWidth=w;x.beginPath();x.moveTo(p[0]+ox,p[1]+oy);x.quadraticCurveTo(k[0]+ox,k[1]+oy,q[0]+ox,q[1]+oy);x.stroke()};
+// Ogni tratto ricorda da solo dove si trova: quello automatico e quello del dito non si mescolano.
+const brush=R=>{let l=null,m=null;return{to(x,y){const n=[x,y];if(!l){l=m=n}else if(Math.hypot(x-l[0],y-l[1])<2)return;const e=[(l[0]+x)/2,(l[1]+y)/2];line(gs,R*.96,l,m,e,4,R*.09);br.forEach(b=>{g.strokeStyle=b.c;line(g,b.w*R,l,m,e,b.x*R,b.y*R)});m=e;l=n},up(){l=m=null}}};
+let run=0,idle=0,used=0;const both=o=>[sh,cv].forEach((c,i)=>{c.style.opacity=o?(i?1:.2):0});
+const auto=()=>{lay();both(1);used=0;const id=++run,W=cv.clientWidth,H=cv.clientHeight,b=brush(W<760?84:150),at=u=>[W*(.3+.62*u),H*(.34+.2*Math.sin(u*9.2+.4)-.1*u)];let t=0,t0=0;const go=n=>{if(id!==run)return;t0=t0||n;const z=Math.min(1,(n-t0)/2200);for(;t<=z;t+=.006)b.to(...at(t));if(z<1)tick(go)};if(calm)for(;t<=1;t+=.006)b.to(...at(t));else tick(go)};
+auto();let rw=innerWidth;addEventListener("resize",()=>{if(innerWidth!==rw){rw=innerWidth;auto()}});
+// Quando si smette, la pelle assorbe la crema e lo schermo torna pulito.
+let me=brush(90);const rest=()=>{clearTimeout(idle);if(used)idle=setTimeout(()=>{both(0);idle=setTimeout(auto,1300)},5000)};
+cv.addEventListener("pointermove",e=>{const b=cv.getBoundingClientRect();if(cv.style.opacity==="0")return;used=1;const l=e.getCoalescedEvents?.()||[];(l.length?l:[e]).forEach(p=>me.to(p.clientX-b.left,p.clientY-b.top));rest()});
+["pointerleave","pointercancel","pointerdown","pointerup"].forEach(n=>cv.addEventListener(n,()=>{me.up();if(n==="pointerdown")me=brush(cv.clientWidth<760?60:90)}));
+const I=$("input"),dl=$(".dial"),up=()=>{const v=+I.value,a=v/120*6.2832;$("[data-t]").textContent=v;$("[data-arc]").setAttribute("stroke-dasharray",v+" 200");const k=$("[data-kn]");k.setAttribute("cx",100+Math.sin(a)*88);k.setAttribute("cy",100-Math.cos(a)*88);$$("[data-min]").forEach(l=>l.classList.toggle("no",+l.dataset.min>v))};up();I.addEventListener("input",up);
+let dr=0;const tn=e=>{const b=dl.getBoundingClientRect();let a=Math.atan2(e.clientX-b.left-b.width/2,-(e.clientY-b.top-b.height/2));if(a<0)a+=6.2832;I.value=a/6.2832*120;up()};dl.addEventListener("pointerdown",e=>{dr=1;dl.setPointerCapture(e.pointerId);tn(e)});dl.addEventListener("pointermove",e=>dr&&tn(e));dl.addEventListener("pointerup",()=>dr=0);
+</script>
+</body>
+</html>

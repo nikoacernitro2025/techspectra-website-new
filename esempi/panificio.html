@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panificio: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#F6BC34;color:#3A1B08;font-family:"Bricolage Grotesque",sans-serif}
+.logo{font-weight:800;font-size:24px}.cta{background:#3A1B08;color:#FFE9B8;border-radius:12px;padding:13px 22px;font-weight:600}
+.hero{padding:10px 48px 0;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:end;min-height:min(720px,86vh)}
+h1{font-weight:800;font-size:clamp(3.6rem,9.6vw,9rem);line-height:.84;letter-spacing:-.06em}
+.hero p{font-size:21px;margin:26px 0 40px;max-width:22em}
+.oven{position:relative;align-self:end;height:520px;border-radius:300px 300px 0 0;background:#3A1B08;overflow:hidden}
+.oven::before{content:"";position:absolute;inset:34px 34px 0;border-radius:270px 270px 0 0;background:radial-gradient(circle at 50% 100%,#FF7A1A,#C23A0A 60%,#7A1E05)}
+.oven svg{position:absolute;left:9%;bottom:40px;width:82%;opacity:0;transform:translateY(180px) scale(.8);transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .3s}
+.oven svg.on{opacity:1;transform:none}
+.time{background:#FFF3D6;padding:44px 48px 64px;display:grid;grid-template-columns:auto 1fr;gap:20px 56px;align-items:center}
+.time output{font-weight:800;font-size:clamp(4rem,9vw,8rem);line-height:.9;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.time h2{font-weight:800;font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.04em}.time p{font-size:19px}
+.time input{grid-column:1/-1;accent-color:#C23A0A}
+.foot{background:#3A1B08;color:#FFE9B8}.foot h2{font-weight:800;letter-spacing:-.04em}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:10px 20px 0}.oven{height:340px;border-radius:200px 200px 0 0}.oven::before{inset:20px 20px 0;border-radius:180px 180px 0 0}.time{padding:32px 20px 44px;grid-template-columns:1fr}}
+.top{display:flex;justify-content:space-between;align-items:flex-start;padding:30px 48px 0;font-weight:600;font-size:18px;line-height:1.25;min-height:120px}
+.stk{position:absolute;right:44px;top:62px;z-index:6;width:156px;height:156px;border-radius:50%;background:#C23A0A;color:#FFF3D6;display:grid;place-items:center;font-weight:800;font-size:24px;transition:transform .5s cubic-bezier(.2,1.5,.4,1)}.emb .stk{top:22px}.stk:hover{transform:rotate(14deg) scale(1.06)}.stk svg{position:absolute;inset:0;animation:rt 24s linear infinite}@keyframes rt{to{transform:rotate(360deg)}}.stk text{font:600 18.6px "Bricolage Grotesque";fill:#FFF3D6}
+.rc{background:#3A1B08;color:#FFE9B8;padding:76px 48px 0;display:grid;grid-template-columns:1fr 420px;gap:48px;font-size:19px}.rc h2{font-weight:800;font-size:clamp(2.2rem,4.4vw,4rem);letter-spacing:-.045em}.rc p{margin-top:16px;max-width:26em}
+.sl{background:#FFFDF6;color:#3A1B08;padding:30px 28px 40px;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),95% 100%,90% calc(100% - 14px),85% 100%,80% calc(100% - 14px),75% 100%,70% calc(100% - 14px),65% 100%,60% calc(100% - 14px),55% 100%,50% calc(100% - 14px),45% 100%,40% calc(100% - 14px),35% 100%,30% calc(100% - 14px),25% 100%,20% calc(100% - 14px),15% 100%,10% calc(100% - 14px),5% 100%,0 calc(100% - 14px));margin-bottom:40px}
+.sl li{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:2px dotted #C9A877}.sl li span{display:flex;align-items:center;gap:8px}.sl li button{width:36px;height:36px;border-radius:8px;background:#F6BC34;font-weight:800}.sl output{min-width:1.3em;text-align:center;font-weight:800}.ok{width:100%;margin-top:18px;padding:15px;background:#3A1B08;color:#FFE9B8;font-weight:700;border-radius:8px}
+@media(max-width:760px){.top{padding:22px 20px 0;min-height:96px}.stk{width:112px;height:112px;right:14px;top:92px;font-size:18px}.emb .stk{top:14px}.rc{grid-template-columns:1fr;padding:52px 20px 0}}
+  </style>
+</head>
+<body data-nome="Forno Tilde" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=panificio">Ne voglio uno mio</a></div>
+<header class="top"><p>Lievito madre<br>dal lunedì alla domenica</p><button class="stk" data-say="Ordine per domani: passa a ritirarlo dalle 7"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cr" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs><text><textPath href="#cr">ordina per domani, ritira dalle sette, </textPath></text></svg><b>Ordina</b></button></header>
+<main><section class="hero"><div><h1 class="nm" data-n data-fit="3"></h1><p>Pane a lievito madre, sfornato ogni mattina a <span data-c></span>. Sposta l'ora e guarda cosa esce dal forno.</p></div>
+<div class="oven" aria-hidden="true">
+<svg class="on" viewBox="0 0 400 230"><ellipse cx="200" cy="130" rx="190" ry="96" fill="#B5651D"/><ellipse cx="200" cy="112" rx="182" ry="84" fill="#D98B35"/><ellipse cx="180" cy="86" rx="130" ry="44" fill="#EBAA57"/><g fill="none" stroke="#FFE2AC" stroke-width="13" stroke-linecap="round"><path d="M92 138C100 100 118 74 142 58"/><path d="M160 154C168 112 186 76 212 50"/><path d="M230 158C238 118 254 86 278 62"/></g></svg>
+<svg viewBox="0 0 400 230"><rect x="14" y="60" width="372" height="150" rx="44" fill="#B8741F"/><rect x="14" y="42" width="372" height="146" rx="44" fill="#EDB44C"/><g fill="#C98A2A"><ellipse cx="70" cy="86" rx="15" ry="9"/><ellipse cx="130" cy="130" rx="15" ry="9"/><ellipse cx="180" cy="78" rx="15" ry="9"/><ellipse cx="240" cy="126" rx="15" ry="9"/><ellipse cx="300" cy="84" rx="15" ry="9"/><ellipse cx="340" cy="140" rx="15" ry="9"/><ellipse cx="80" cy="150" rx="15" ry="9"/><ellipse cx="200" cy="160" rx="15" ry="9"/><ellipse cx="280" cy="164" rx="15" ry="9"/></g><g stroke="#4F7A2B" stroke-width="5" stroke-linecap="round"><path d="M100 104l20-10M210 104l22 8M322 112l-18 12M150 164l20 6"/></g></svg>
+<svg viewBox="0 0 400 230"><path d="M22 190C24 92 100 22 200 22S376 92 378 190C340 214 316 170 280 154C232 134 168 134 120 154C84 170 60 214 22 190Z" fill="#C9762A"/><path d="M22 190C24 92 100 22 200 22S376 92 378 190C372 110 292 58 200 58S28 110 22 190Z" fill="#EBA64E"/><g fill="none" stroke="#9A5216" stroke-width="7" stroke-linecap="round"><path d="M76 84C92 104 98 130 92 164M140 42C158 72 164 106 156 140M260 42C242 72 236 106 244 140M324 84C308 104 302 130 308 164"/></g></svg>
+<svg viewBox="0 0 400 230"><path d="M40 200L360 200L330 60L70 60Z" fill="#B0301A"/><path d="M60 46h280a20 20 0 0 1 0 40H60a20 20 0 0 1 0-40Z" fill="#E0A04A"/><g fill="#FFF1D2"><ellipse cx="130" cy="126" rx="38" ry="18"/><ellipse cx="246" cy="114" rx="34" ry="16"/><ellipse cx="196" cy="170" rx="42" ry="18"/><ellipse cx="312" cy="168" rx="26" ry="14"/></g><g fill="#3E7A35"><ellipse cx="180" cy="122" rx="17" ry="9"/><ellipse cx="284" cy="146" rx="17" ry="9"/><ellipse cx="116" cy="166" rx="16" ry="9"/></g></svg>
+</div></section>
+<section class="time"><output for="ora">6:00</output><div><h2 data-t>Pagnotte e filoni</h2><p data-d>I primi a uscire, ancora caldi.</p></div><input id="ora" type="range" min="6" max="12" step=".5" value="6" aria-label="Scegli l'ora e vedi cosa esce dal forno"></section></main>
+<footer class="rc"><div><h2>Cosa ti metto da parte?</h2><p>Segna quello che ti serve: domani mattina lo trovi pronto al banco.</p><p>Lunedì a sabato 6-13, domenica 7-12, in centro a <span data-c></span></p></div><div class="sl"><ul><li>Pagnotta da mezzo chilo<span><button data-q="-1" aria-label="Togli Pagnotta da mezzo chilo">-</button><output>0</output><button data-q="1" aria-label="Aggiungi Pagnotta da mezzo chilo">+</button></span></li><li>Focaccia<span><button data-q="-1" aria-label="Togli Focaccia">-</button><output>0</output><button data-q="1" aria-label="Aggiungi Focaccia">+</button></span></li><li>Cornetto<span><button data-q="-1" aria-label="Togli Cornetto">-</button><output>0</output><button data-q="1" aria-label="Aggiungi Cornetto">+</button></span></li><li>Pizza al trancio<span><button data-q="-1" aria-label="Togli Pizza al trancio">-</button><output>0</output><button data-q="1" aria-label="Aggiungi Pizza al trancio">+</button></span></li></ul><button class="ok" data-ok>Mettili da parte</button></div></footer>
+<script src="base.js"></script>
+<script>
+const K=$$('.sl li');K.forEach(l=>$$('button',l).forEach(b=>b.addEventListener('click',()=>{const o=$('output',l);o.textContent=Math.max(0,Math.min(12,+o.textContent+ +b.dataset.q))})));$('[data-ok]').onclick=()=>{const n=K.reduce((a,l)=>a+ +$('output',l).textContent,0);say(n?'Segnato: '+n+(n>1?' pezzi':' pezzo')+' per domani mattina':'Scegli prima cosa ti serve')};
+const D=[[6,"Pagnotte e filoni","I primi a uscire, ancora caldi."],[7.5,"Focaccia al rosmarino","Olio, sale grosso e crosta sottile."],[9,"Cornetti e brioche","Sfogliati a mano la sera prima."],[11,"Pizza al trancio","Per il pranzo, finché ce n'è."]],v=$$(".oven svg");
+$("#ora").addEventListener("input",e=>{const h=+e.target.value;$(".time output").textContent=Math.floor(h)+(h%1?":30":":00");let k=0;D.forEach((d,i)=>{if(h>=d[0])k=i});v.forEach((s,i)=>s.classList.toggle("on",i===k));$("[data-t]").textContent=D[k][1];$("[data-d]").textContent=D[k][2]});
+</script>
+</body>
+</html>

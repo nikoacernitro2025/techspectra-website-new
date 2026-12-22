@@ -53,3 +53,6 @@ Il fantasma ("spettro"). Fa anche da mascotte: spunta ogni tanto (`data-spook`),
 ## Riferimento per esempi e tempi
 Hair&Barber Revolution è il riferimento per esempi, velocità e confronti in tutto il sito. Officina del Make-Up resta solo tra i lavori. Tempo mostrato: 0,7 s con una buona connessione (misurato a dicembre 2026).
 I siti d'esempio non devono somigliare ai siti dei clienti né tra loro: niente caratteri, colori o disposizione in comune, altrimenti sembrano fatti con un modello pronto.
+
+## Parole che contano
+Nei titoli data-hit="n" sottolinea a mano le ultime n parole; nei testi ogni `<b>` si evidenzia quando arriva sullo schermo (classe `kw`, messa da script.js). In apertura si sottolinea sempre "ti porta clienti". Dopo ogni modifica ai siti d'esempio vanno provati tutti i comandi, anche trascinando.

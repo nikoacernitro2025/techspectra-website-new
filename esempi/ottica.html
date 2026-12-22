@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ottica: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500..800&family=Hanken+Grotesk:wght@400..700&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#FFE23D;color:#10131F;font-family:"Hanken Grotesk",sans-serif}
+.logo{font:800 22px Syne,sans-serif}.cta{background:#2340FF;color:#fff;border-radius:99px;padding:13px 24px;font-weight:700}
+.hero{position:relative;height:min(780px,90vh);overflow:hidden;touch-action:pan-y;--x:50%;--y:50%}
+.ly{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 48px 80px}
+.ly .big{font:800 clamp(3.8rem,12.6vw,12.4rem)/.86 Syne,sans-serif;letter-spacing:-.06em;width:100%}
+.ly p{font-size:24px;font-weight:600;margin-top:22px}
+.bl{filter:blur(13px);opacity:.75}
+.cl{background:#fff;color:#2340FF;clip-path:url(#lens)}
+.fr{position:absolute;left:var(--x);top:var(--y);width:700px;translate:-50% -50%;pointer-events:none;filter:drop-shadow(0 26px 18px rgba(16,19,31,.28))}
+.bar{background:#2340FF;color:#fff;padding:78px 48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.bar h2{font:800 clamp(2.4rem,4.8vw,4.4rem)/.98 Syne,sans-serif;letter-spacing:-.05em}
+.fs{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.fs button{padding:14px 20px;border:2px solid #fff;border-radius:99px;font-weight:700}.fs button[aria-pressed=true]{background:#FFE23D;border-color:#FFE23D;color:#10131F}
+.bar li{padding:18px 0;border-top:2px solid rgba(255,255,255,.35);font-size:20px}.bar li b{font:700 26px Syne,sans-serif;display:block}
+.foot h2{font:800 clamp(2rem,4vw,3.4rem)/1 Syne,sans-serif}
+@media(max-width:760px){.hero{height:600px}.fr{width:420px}.ly{padding:20px 20px 60px}.ly p{font-size:19px}.bar{grid-template-columns:1fr;padding:54px 20px}}
+.top{position:absolute;z-index:5;left:48px;top:66px;display:grid;gap:4px;font:700 26px/1 Syne,sans-serif;pointer-events:auto}.emb .top{top:28px}.top a:nth-child(2){font-size:18px}.top a:nth-child(3){font-size:13px}.top a:hover{color:#2340FF}
+.tv{text-align:center;padding:70px 24px 64px;font-family:Syne,sans-serif;font-weight:800;line-height:1.02;letter-spacing:.02em}.tv p:nth-child(1){font-size:clamp(3.500rem,15vw,13rem);letter-spacing:.06em}.tv p:nth-child(2){font-size:clamp(2.4rem,6.6vw,5.6rem);letter-spacing:.08em}.tv p:nth-child(3){font-size:clamp(1.3rem,3vw,2.5rem);letter-spacing:.1em;margin-top:12px;text-transform:uppercase}.tv p:nth-child(4){font-size:clamp(1rem,1.6vw,1.4rem);letter-spacing:.1em;margin-top:14px}.tv button{margin-top:26px;font-weight:700;font-size:16px;border-bottom:3px solid #2340FF;padding:10px 2px}
+@media(max-width:760px){.top{left:20px;top:92px;font-size:20px}.emb .top{top:20px}}
+  </style>
+</head>
+<body data-nome="Ottica Diotti" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=ottica">Ne voglio uno mio</a></div>
+<header class="top"><a href="#bar">VISTA</a><a href="#bar">OCCHIALI DA SOLE</a><a href="#bar">LENTI A CONTATTO</a></header>
+<main><section class="hero"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="lens"><rect data-a rx="1"/><rect data-b rx="1"/></clipPath></svg>
+<div class="ly bl" aria-hidden="true"><div class="big nm" data-n data-fit="2"></div><p>Occhiali e controllo della vista a <span data-c></span></p></div><div class="ly cl"><h1 class="big nm" data-n data-fit="2"></h1><p>Occhiali e controllo della vista a <span data-c></span></p></div>
+<svg class="fr" viewBox="0 0 700 280" aria-hidden="true"><g fill="none" stroke="#10131F" stroke-width="24"><rect data-fa x="24" y="24" width="290" height="230"/><rect data-fb x="386" y="24" width="290" height="230"/><path d="M314 104Q350 66 386 104"/></g></svg></section>
+<section class="bar" id="bar"><div><h2>Muovi gli occhiali e cambia montatura</h2><div class="fs" role="group" aria-label="Montatura"><button type="button" aria-pressed="true" data-o="0">Morbida</button><button type="button" aria-pressed="false" data-o="1">Tonda</button><button type="button" aria-pressed="false" data-o="2">Squadrata</button></div></div><ul><li><b>Controllo della vista</b>Venti minuti, senza fretta</li><li><b>Montature</b>Le provi con calma davanti allo specchio</li><li><b>Riparazioni</b>Viti e naselli al momento</li></ul></section></main>
+<footer class="tv"><p>VIENI</p><p>A PROVARLI</p><p>IN CENTRO A <span data-c></span></p><p>LUNEDÌ A SABATO, 9-12:30 E 15-19</p><button data-say="Controllo della vista prenotato">Leggi anche questa? Prenota il controllo</button></footer>
+<script src="base.js"></script>
+<script>
+const H=$(".hero"),fr=$(".fr"),R=[110,145,34];let k=0,tx=.5,ty=.46,x=.5,y=.46,mine=0;
+const lay=()=>{const b=H.getBoundingClientRect(),s=fr.clientWidth/700,L=x*b.width-350*s,T=y*b.height-140*s;H.style.setProperty("--x",x*100+"%");H.style.setProperty("--y",y*100+"%");[["[data-a]",24],["[data-b]",386]].forEach(([q,o])=>{const e=$(q);[["x",L+o*s],["y",T+24*s],["width",290*s],["height",230*s],["rx",R[k]*s]].forEach(([n,v])=>e.setAttribute(n,v))});$$("[data-fa],[data-fb]").forEach(e=>e.setAttribute("rx",R[k]))};
+H.addEventListener("pointermove",e=>{const b=H.getBoundingClientRect();mine=1;tx=(e.clientX-b.left)/b.width;ty=(e.clientY-b.top)/b.height});
+const go=t=>{if(!mine&&!calm){tx=.5+Math.sin(t/1900)*.17;ty=.45+Math.sin(t/1300)*.05}x+=(tx-x)*.12;y+=(ty-y)*.12;lay();tick(go)};tick(go);
+pick("[data-o]",b=>{k=+b.dataset.o;scrollTo({top:0,behavior:calm?"auto":"smooth"})});
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fiorista: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400..600&family=Caveat:wght@600&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#0E3A2D;color:#FBEFD9;font-family:"Instrument Sans",sans-serif}
+.logo{font:400 26px Gloock,serif}.cta{background:#FF8FA8;color:#2A0D16;border-radius:99px;padding:13px 24px;font-weight:600}
+.hero{position:relative;height:min(860px,100vh);margin-top:-86px;overflow:hidden;text-align:center;cursor:copy}
+h1{position:relative;font:400 clamp(4rem,14vw,13rem)/.95 Gloock,serif;letter-spacing:-.03em;padding:110px 40px 0}
+.hero>p{position:relative;font-size:21px;margin-top:10px}
+.field{position:absolute;inset:0;width:100%;height:100%}
+.fl{transform-box:fill-box;transform-origin:50% 50%;animation:up .9s cubic-bezier(.2,1.3,.4,1) both}@keyframes up{from{transform:scale(0) rotate(-90deg)}}
+.st{stroke-dasharray:900;animation:st 1.2s ease-out both}@keyframes st{from{stroke-dashoffset:900}}
+.bar{background:#FBEFD9;color:#0E3A2D;padding:64px 48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.bar h2{font:400 clamp(2.4rem,5vw,4.6rem)/1 Gloock,serif}.bar p{margin-top:14px;font-size:19px}
+.ch{display:flex;flex-wrap:wrap;gap:10px}.ch button{padding:14px 20px;border-radius:99px;border:2px solid #0E3A2D;font-weight:600}.ch button[aria-pressed=true]{background:#0E3A2D;color:#FBEFD9}
+.foot h2{font:400 clamp(2rem,4vw,3.4rem)/1 Gloock,serif}
+@media(max-width:760px){.hero{height:660px}h1{padding:120px 20px 0}.hero>p{padding:0 30px;font-size:18px}.bar{grid-template-columns:1fr;padding:48px 20px}}
+.top{position:relative;z-index:5;display:grid;grid-template-columns:auto auto 1fr auto auto;gap:40px;padding:30px 48px;font-weight:600;height:86px}.top a{border-bottom:2px solid transparent}.top a:hover{border-color:#FF8FA8}
+.bi{background:#FF8FA8;color:#2A0D16;padding:80px 48px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;font-size:18px}.bi h2{font:400 clamp(2.2rem,4.2vw,3.8rem)/1.02 Gloock,serif}.bi label{display:block;font-weight:600;margin:26px 0 12px}.bi input{display:block;width:100%;margin-top:8px;padding:16px 4px;border:0;border-bottom:3px solid #2A0D16;background:none;font:inherit;font-size:22px;color:inherit}.bi input::placeholder{color:#7A3048}.bi button{background:#2A0D16;color:#fff;padding:16px 28px;border-radius:40px 40px 40px 6px;font-weight:600;margin:10px 0 20px}
+.cd{background:#FFFCF3;aspect-ratio:1.5;display:grid;place-items:center;padding:30px;transform:rotate(-4deg);box-shadow:0 30px 40px -24px rgba(42,13,22,.6);position:relative}.cd::before{content:"";position:absolute;left:50%;top:-20px;width:26px;height:60px;border-radius:14px;border:5px solid #0E3A2D;border-bottom:0}.cd p{font:600 clamp(2.4rem,4.4vw,4rem)/1.05 Caveat,cursive;text-align:center;overflow-wrap:anywhere;color:#1F3FA8}
+@media(max-width:760px){.top{gap:18px;padding:26px 20px;font-size:15px}.bi{grid-template-columns:1fr;padding:52px 20px}}
+  </style>
+</head>
+<body data-nome="Fiordaliso" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=fiorista">Ne voglio uno mio</a></div>
+<header class="top"><a href="#bi">Mazzi</a><a href="#bi">Matrimoni</a><i></i><a href="#bi">Consegne</a><a href="#bi">Biglietti</a></header>
+<main><section class="hero"><svg class="field" viewBox="0 0 1400 860" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg><h1 class="nm" data-n data-fit="2"></h1><p>Fiori di stagione a <span data-c></span>. Tocca il prato per aggiungerne uno.</p></section>
+<section class="bar"><div><h2 data-t>Per dire grazie</h2><p data-d>Ranuncoli e margherite, legati larghi. Senza troppa carta.</p></div><div class="ch" role="group" aria-label="Per quale occasione"><button type="button" aria-pressed="true" data-o="0">Per dire grazie</button><button type="button" aria-pressed="false" data-o="1">Per un amore</button><button type="button" aria-pressed="false" data-o="2">Per la tavola</button><button type="button" aria-pressed="false" data-o="3">Per scusarsi</button></div></section></main>
+<footer class="bi" id="bi"><div><h2>Il biglietto lo scriviamo noi, a mano</h2><label>Cosa vuoi dire?<input type="text" maxlength="60" placeholder="Buon compleanno, mamma" data-w></label><button data-say="Mazzo e biglietto ordinati">Aggiungilo al mazzo</button><p>Tutti i giorni 8:30-19, domenica 9-13. Consegna in giornata a <span data-c></span> se ordini entro mezzogiorno.</p></div><div class="cd" aria-hidden="true"><p data-wt>Buon compleanno, mamma</p></div></footer>
+<script src="base.js"></script>
+<script>
+$('[data-w]').addEventListener('input',e=>$('[data-wt]').textContent=e.target.value||'Buon compleanno, mamma');
+const f=$(".field"),C=[["#FF8FA8","#FFD24A"],["#FFD24A","#8A3B12"],["#F4F0E6","#F0A400"],["#8FB8FF","#FFE68A"],["#FF6A3D","#3A0E12"],["#D9A5FF","#FFE68A"]];
+let pal=C;
+const fl=(x,y,r,d)=>{const [c,m]=pal[Math.floor(rnd()*pal.length)],n=[6,8,12][Math.floor(rnd()*3)];const s=S("path",{d:`M${x} ${y}Q${x+(rnd()-.5)*90} ${(y+900)/2} ${x+(rnd()-.5)*50} 900`,fill:"none",stroke:"#3E8A5C","stroke-width":6,class:"st"},f);s.style.animationDelay=d+"s";const g=S("g",{class:"fl"},f);g.style.animationDelay=d+.3+"s";for(let i=0;i<n;i++)S("ellipse",{cx:x,cy:y-r*.6,rx:r*(n>8?.2:.34),ry:r*.5,fill:c,transform:`rotate(${i*360/n} ${x} ${y})`},g);S("circle",{cx:x,cy:y,r:r*.27,fill:m},g)};
+const grow=()=>{f.textContent="";for(let i=0;i<34;i++){const x=20+i*41.5+rnd()*24;fl(x,520+Math.abs(x-700)*-.12+rnd()*250,38+rnd()*46,i*.02+rnd()*.4)}};grow();
+$(".hero").addEventListener("click",e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(f.getScreenCTM().inverse());fl(p.x,p.y,44+rnd()*36,0)});
+const O=[["Per dire grazie","Ranuncoli e margherite, legati larghi. Senza troppa carta.",C],["Per un amore","Rose da giardino, quelle che profumano davvero.",[C[0],["#E2264D","#FFD24A"],["#FFC2CF","#E2264D"]]],["Per la tavola","Basso e largo, così a cena ci si vede in faccia.",[C[1],C[2],C[4]]],["Per scusarsi","Fiordalisi. Il biglietto però lo scrivi tu.",[C[3],["#5B7BFF","#1A1F4A"],C[2]]]];
+pick("[data-o]",b=>{const o=O[b.dataset.o];$("[data-t]").textContent=o[0];$("[data-d]").textContent=o[1];pal=o[2];grow()});
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Falegname: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@300..800&family=Work+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{--w1:#D8B27C;--w2:#A9783F;--w3:#5E3A1A;background:#EFE4D2;color:#2B1B0E;font-family:"Work Sans",sans-serif}
+.logo{font:700 21px "Hepta Slab",serif}.cta{background:#2B1B0E;color:#EFE4D2;padding:13px 22px;font-weight:600}
+.hero{position:relative;height:min(800px,92vh);margin-top:-80px;overflow:hidden;background:var(--w1);transition:background-color .6s}
+.rings{position:absolute;left:50%;top:0;height:100%;width:100%;translate:-50% 0}.rings path{fill:none;stroke:var(--w2);transition:stroke .6s;stroke-dasharray:1;stroke-dashoffset:0;animation:ri 2.4s ease-out both}@keyframes ri{from{stroke-dashoffset:1}}
+.pl{position:absolute;left:48px;bottom:48px;background:#EFE4D2;padding:34px 38px 38px;max-width:min(720px,calc(100% - 96px))}
+h1{font:800 clamp(2.8rem,6.6vw,6.2rem)/.95 "Hepta Slab",serif;letter-spacing:-.05em}
+.pl p{font-size:20px;margin-top:16px;max-width:24em}
+.nav{z-index:6}.nav .logo,.nav ul{background:#EFE4D2;padding:10px 16px}
+.mk{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;padding:84px 48px;align-items:center}
+.mk h2{font:700 clamp(2.2rem,4vw,3.7rem)/1.05 "Hepta Slab",serif;letter-spacing:-.04em}
+.mk .o{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}.mk .o button{border:2px solid #2B1B0E;padding:12px 18px;font-weight:600}.mk .o button[aria-pressed=true]{background:#2B1B0E;color:#EFE4D2}
+.tab *{transition:fill .6s}
+.tab .leg{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.foot{background:#2B1B0E;color:#EFE4D2}.foot h2{font:700 clamp(2rem,3.6vw,3rem)/1.05 "Hepta Slab",serif}
+@media(max-width:760px){.hero{height:620px}.pl{left:20px;bottom:20px;max-width:calc(100% - 40px);padding:24px}.mk{grid-template-columns:1fr;padding:56px 20px;gap:36px}}
+.rl{position:relative;z-index:6;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;align-items:end;height:80px;padding:0 48px 26px;background:repeating-linear-gradient(90deg,#2B1B0E 0 2px,transparent 2px 100px) 0 100%/100% 22px no-repeat,repeating-linear-gradient(90deg,#2B1B0E 0 1px,transparent 1px 20px) 0 100%/100% 11px no-repeat,#F2C230;font-weight:600}.hero{margin-top:0!important}
+.end{background:#2B1B0E;color:#EFE4D2;display:grid;grid-template-columns:1fr auto;align-items:stretch}.end p{padding:52px 48px;font:300 clamp(1.4rem,2.5vw,2.1rem)/1.3 "Hepta Slab",serif;max-width:26em}.end button{background:#F2C230;color:#2B1B0E;padding:0 56px;font:700 22px "Hepta Slab",serif}
+@media(max-width:760px){.rl{grid-template-columns:1fr auto;padding:0 20px 26px}.rl a:nth-child(n+3){display:none}.end{grid-template-columns:1fr}.end p{padding:40px 20px}.end button{padding:24px}}
+  </style>
+</head>
+<body data-nome="Bottega Larice" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=falegname">Ne voglio uno mio</a></div>
+<header class="rl"><a class="logo" href="#" data-n></a><a href="#mk">Cucine</a><a href="#mk">Tavoli</a><a href="#mk">Restauro</a></header>
+<main><section class="hero"><svg class="rings" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div class="pl"><h1 class="nm" data-n data-fit="2"></h1><p>Mobili su misura a <span data-c></span>. Li disegno, li costruisco e li monto io.</p></div></section>
+<section class="mk" id="mk"><svg class="tab" viewBox="0 0 700 420" role="img" aria-label="Disegno del tavolo scelto"><g class="leg" data-l><path d="M110 170h54l-20 230h-28Z" fill="var(--w3)"/></g><g class="leg" data-r><path d="M536 170h54l-6 230h-28Z" fill="var(--w3)"/></g><rect data-top x="50" y="130" width="600" height="46" fill="var(--w2)"/><path data-in d="M50 130L130 74H570L650 130Z" fill="var(--w1)"/><path d="M190 108H470M250 92H540M150 120H380" stroke="var(--w2)" stroke-width="3" fill="none"/></svg>
+<div><h2>Scegli il legno, poi la lunghezza</h2><div class="o" role="group" aria-label="Legno"><button type="button" aria-pressed="true" data-o="0">Rovere</button><button type="button" aria-pressed="false" data-o="1">Noce</button><button type="button" aria-pressed="false" data-o="2">Frassino</button><button type="button" aria-pressed="false" data-o="3">Ciliegio</button></div><input type="range" min="140" max="260" step="10" value="200" aria-label="Lunghezza del tavolo" style="accent-color:#2B1B0E"><p style="font-size:20px">Tavolo in <b data-t>rovere</b>, <b data-m>200 cm</b>. Ci stanno <b data-p>8 persone</b>.</p></div></section></main>
+<footer class="end"><p>La bottega è in centro a <b data-c></b>, aperta da lunedì a venerdì, 8-18. Il sabato su appuntamento.</p><button data-say="Richiesta inviata: vengo a prendere le misure">Chiedi un sopralluogo</button></footer>
+<script src="base.js"></script>
+<script>
+const r=$(".rings");for(let i=1;i<34;i++){let d="";for(let k=0;k<=72;k++){const a=k/72*Math.PI*2,R=i*27+Math.sin(a*3+i*.12)*i*1.5+Math.sin(a*5+1)*i*.7+Math.cos(a-.6)*i*2.4;d+=(k?"L":"M")+(960+Math.cos(a)*R*1.12).toFixed(1)+" "+(330+Math.sin(a)*R).toFixed(1)}const p=S("path",{d:d+"Z","stroke-width":2+(i*7%5)*1.7,pathLength:1},r);p.style.animationDelay=i*.03+"s"}
+const O=[["rovere","#D8B27C","#A9783F","#5E3A1A"],["noce","#8A5B3A","#5B3620","#2E1A0E"],["frassino","#EAD9B9","#C9AE7E","#8B6E43"],["ciliegio","#C97B4E","#9A4C2A","#5A2414"]];
+pick("[data-o]",b=>{const o=O[b.dataset.o];$("[data-t]").textContent=o[0];[1,2,3].forEach(i=>document.body.style.setProperty("--w"+i,o[i]))});
+$("input").addEventListener("input",e=>{const v=+e.target.value,k=(v-200)*1.3;$("[data-m]").textContent=v+" cm";$("[data-p]").textContent=Math.floor(v/50)*2+(v>=240?2:0)+" persone";const x=50-k/2,X=650+k/2;$("[data-top]").setAttribute("x",x);$("[data-top]").setAttribute("width",X-x);$("[data-in]").setAttribute("d",`M${x} 130L${x+80} 74H${X-80}L${X} 130Z`);$("[data-l]").style.transform=`translateX(${-k/2}px)`;$("[data-r]").style.transform=`translateX(${k/2}px)`});
+</script>
+</body>
+</html>

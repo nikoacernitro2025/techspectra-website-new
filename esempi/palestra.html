@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Palestra: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400..700&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#0C0D0A;color:#F3F5EA;font-family:Archivo,sans-serif}
+.logo{font:400 26px Anton,sans-serif;text-transform:uppercase}.cta{background:#D3FF2E;color:#0C0D0A;padding:14px 24px;font-weight:700}
+.hero{padding:0 48px 40px;overflow:hidden;position:relative;text-align:center}
+h1{font:400 clamp(6rem,28vw,26rem)/.92 Anton,sans-serif;text-transform:uppercase;color:#D3FF2E;letter-spacing:-.02em;width:100%}
+.bb{position:relative;margin:-9% auto 0;width:min(1240px,100%)}
+.bb rect{transition:transform .5s cubic-bezier(.2,1.5,.4,1)}.pp{animation:pp .5s cubic-bezier(.2,1.5,.4,1)}@keyframes pp{from{transform:translateX(var(--f));opacity:0}}
+.ld{display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;font-size:20px}
+.ld output{font:400 64px/1 Anton,sans-serif;min-width:3.2em}
+.ld button{width:64px;height:64px;font-size:30px;background:#F3F5EA;color:#0C0D0A;font-weight:700}.ld button:active{transform:scale(.94)}
+.wk{background:#F3F5EA;color:#0C0D0A;padding:76px 48px}
+.wk h2{font:400 clamp(3rem,7vw,6.4rem)/1 Anton,sans-serif;text-transform:uppercase}
+.d{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:26px 0}.d button{padding:16px 6px;background:#DADDCB;font-weight:700}.d button[aria-pressed=true]{background:#0C0D0A;color:#D3FF2E}
+.wk li{display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center;padding:16px 0;border-bottom:2px solid #0C0D0A;font-size:20px;animation:li .4s both}@keyframes li{from{opacity:0;transform:translateY(20px)}}.wk li b{font:400 34px/1.1 Anton,sans-serif;text-transform:uppercase}
+.wk li button{background:#0C0D0A;color:#fff;padding:12px 18px;font-size:16px;font-weight:600}
+.foot h2{font:400 clamp(2.4rem,5vw,4.4rem)/1 Anton,sans-serif;text-transform:uppercase}
+@media(max-width:760px){.hero{padding:10px 20px 36px}.bb{width:160%;margin-left:-30%;margin-top:-4%}.ld span{order:-1;flex-basis:100%;text-align:center}.wk{padding:52px 20px}.d{grid-template-columns:repeat(3,1fr)}.wk li{grid-template-columns:70px 1fr;gap:10px}.wk li button{grid-column:1/-1}}
+.gr{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:2px solid #F3F5EA;font:400 22px Anton,sans-serif;text-transform:uppercase}.gr>*{padding:20px 22px;text-align:left;border-right:2px solid #F3F5EA;transition:background-color .2s,color .2s}.gr>*:last-child{border:0;background:#D3FF2E;color:#0C0D0A}.gr a:hover{background:#F3F5EA;color:#0C0D0A}
+.end{padding:40px 48px 44px}.end p{display:flex;align-items:center;gap:30px;font:400 clamp(7rem,26vw,24rem)/.95 Anton,sans-serif;color:#D3FF2E}.end p i{flex:1;height:.08em;background:#D3FF2E}.end div{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:21px;font-weight:600}
+@media(max-width:760px){.gr{grid-template-columns:1fr 1fr;font-size:17px}.gr>*{padding:13px 14px;border-bottom:2px solid #F3F5EA}.end{padding:30px 20px}.ld{gap:12px}.ld output{font-size:52px;min-width:2.9em;text-align:center;white-space:nowrap}}
+  </style>
+</head>
+<body data-nome="Ghisa" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=palestra">Ne voglio uno mio</a></div>
+<header class="gr"><a href="#wk">Corsi</a><a href="#wk">Sala pesi</a><a href="#wk">Istruttori</a><button data-say="Lezione di prova prenotata: porta un asciugamano">Prova una lezione</button></header>
+<main><section class="hero"><h1 class="nm" data-n data-fit="1"></h1><svg class="bb" viewBox="0 0 1240 300" role="img" aria-label="Bilanciere"><rect x="20" y="140" width="1200" height="20" fill="#C9CEC0"/><rect x="250" y="128" width="26" height="44" fill="#8B907F"/><rect x="964" y="128" width="26" height="44" fill="#8B907F"/><g data-g></g></svg><div class="ld"><button data-less aria-label="Togli peso">-</button><output>60 kg</output><button data-more aria-label="Aggiungi peso">+</button><span>Quanto carichi oggi?</span></div></section>
+<section class="wk" id="wk"><h2>I corsi della settimana</h2><div class="d" role="group" aria-label="Giorno"><button type="button" aria-pressed="true" data-o="0">Lunedì</button><button type="button" aria-pressed="false" data-o="1">Martedì</button><button type="button" aria-pressed="false" data-o="2">Mercoledì</button><button type="button" aria-pressed="false" data-o="3">Giovedì</button><button type="button" aria-pressed="false" data-o="4">Venerdì</button><button type="button" aria-pressed="false" data-o="5">Sabato</button></div><ul data-u aria-live="polite"></ul></section></main>
+<footer class="end"><p>6<i></i>23</p><div><span>Tutti i giorni, a <span data-c></span></span><button data-say="Qui parte la chiamata alla palestra">Chiama la palestra</button></div></footer>
+<script src="base.js"></script>
+<script>
+const g=$("[data-g]"),K=[[20,250,38,"#D3FF2E"],[15,210,32,"#F3F5EA"],[10,170,26,"#8BA31E"],[5,130,20,"#6E735F"]];let n=[0];
+const dr=nw=>{g.textContent="";let x=248,X=992,s=20;n.forEach((k,i)=>{const [w,h,t,c]=K[k];x-=t+4;[[x,-90],[X,90]].forEach(([q,f])=>{const r=S("rect",{x:q,y:150-h/2,width:t,height:h,rx:6,fill:c},g);if(nw&&i===n.length-1){r.classList.add("pp");r.style.setProperty("--f",f*2+"px")}});X+=t+4;s+=w*2});$("output").textContent=s+" kg";if(s>=160&&nw)say("Ok, adesso qualcuno ti fa assistenza")};dr();
+$("[data-more]").onclick=()=>{if(n.length<6){n.push(n.length<2?0:n.length-1>3?3:n.length-1);dr(1)}};$("[data-less]").onclick=()=>{n.pop();dr()};
+const L=[["Forza","Spinning","Yoga"],["Boxe","Pilates","Forza"],["Funzionale","Yoga","Spinning"],["Forza","Boxe","Mobilità"],["Pilates","Funzionale","Forza"],["Open gym","Boxe","Yoga"]],sh=i=>{$("[data-u]").innerHTML=L[i].map((c,k)=>'<li style="animation-delay:'+k*70+'ms"><span>'+["7:00","13:00","19:30"][k]+"</span><b>"+c+'</b><button data-say="Posto preso: '+c+'">Prendi il posto</button></li>').join("")};sh(0);pick("[data-o]",b=>sh(b.dataset.o));
+</script>
+</body>
+</html>

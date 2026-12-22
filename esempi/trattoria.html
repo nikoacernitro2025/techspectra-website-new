@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Trattoria: sito d'esempio · TechSpectra</title>
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400..700&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+body{background:#1E3B2C;color:#1D2A1C;font-family:Karla,sans-serif}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;min-height:min(860px,96vh)}
+.cloth{position:relative;overflow:hidden;display:grid;place-items:center;background:repeating-linear-gradient(0deg,rgba(190,32,32,.66) 0 54px,transparent 54px 108px),repeating-linear-gradient(90deg,rgba(190,32,32,.66) 0 54px,transparent 54px 108px),#FFFAEF;box-shadow:inset -30px 0 50px -30px rgba(0,0,0,.35)}
+.cloth svg{width:min(88%,640px);overflow:visible;filter:drop-shadow(0 26px 20px rgba(70,8,8,.45))}
+[data-p]{transform-origin:300px 300px;transition:transform .55s cubic-bezier(.5,0,.2,1)}[data-p].out{transform:translateX(-900px) rotate(-160deg)}[data-p].pre{transition:none;transform:translateX(900px) rotate(160deg)}
+.card{position:relative;background:#FFFAEF;margin:44px 48px;padding:44px 48px 36px;display:flex;flex-direction:column;box-shadow:0 30px 50px -30px #000}
+.card::before{content:"";position:absolute;left:50%;top:-14px;width:120px;height:30px;translate:-50% 0;background:#D9B45A;border-radius:4px;box-shadow:0 3px 6px rgba(0,0,0,.3)}
+h1{font:400 clamp(2.8rem,5.4vw,5rem)/.98 "Young Serif",serif;letter-spacing:-.03em}
+.card>p{margin-top:12px;font-size:19px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);margin:30px 0 4px;border-bottom:2px solid #1D2A1C}.days button{padding:12px 0;font-weight:700;font-size:18px;border-radius:8px 8px 0 0}.days [aria-pressed=true]{background:#1D2A1C;color:#FFFAEF}
+.dish{padding:16px 0;border-bottom:1px dashed #A9A38E}.dish b{display:block;font:400 clamp(1.5rem,2.3vw,2rem)/1.15 "Young Serif",serif}.dish{animation:di .5s both}@keyframes di{from{opacity:0;transform:translateY(14px)}}
+.tb{color:#FFFAEF;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:76px 48px}.tb h2{font:400 clamp(2.2rem,4.4vw,4rem)/1.02 "Young Serif",serif}.tb p{font-size:19px;margin:16px 0 26px}
+.tb svg{width:min(100%,460px);margin:auto}.ch{transition:opacity .3s,scale .5s cubic-bezier(.2,1.5,.4,1);transform-box:fill-box;transform-origin:50% 50%}
+.st{display:flex;align-items:center;gap:18px}.st button{width:56px;height:56px;border:2px solid #FFFAEF;border-radius:8px;font-size:26px}.st output{font:400 40px "Young Serif",serif;min-width:4.4em;text-align:center}
+.go{display:block;margin-top:26px;background:#BE2020;padding:17px 30px;border-radius:8px;font-weight:700;font-size:18px}
+.end{color:#C9D6C6;padding:26px 48px 40px;border-top:1px solid #3F5E4C;display:flex;flex-wrap:wrap;gap:8px 40px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.cloth{height:400px}.cloth svg{width:330px}.card{margin:-46px 14px 30px;padding:34px 22px 24px}.tb{grid-template-columns:1fr;padding:36px 20px 56px}.tb svg{order:2;width:300px}.end{padding:24px 20px 36px}}
+  </style>
+</head>
+<body data-nome="Da Ersilia" data-citta="Lecco">
+<div class="rib"><a class="bk" href="../index.html#esempi" data-back><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3L2 10l7 7M2.500 10H18"/></svg>Torna indietro</a><span>Sito d'esempio, attività inventata</span><a href="../contatti.html?m=trattoria">Ne voglio uno mio</a></div>
+<main><section class="hero"><div class="cloth" aria-hidden="true"><svg viewBox="0 0 600 600"><g data-p><circle cx="300" cy="300" r="292" fill="#fff"/><circle cx="300" cy="300" r="276" fill="none" stroke="#1E5A3C" stroke-width="5"/><circle cx="300" cy="300" r="212" fill="#F6F1E6"/><circle cx="300" cy="300" r="212" fill="none" stroke="#E2DAC8" stroke-width="4"/><g data-f></g></g></svg></div>
+<div class="card"><h1 class="nm" data-n data-fit="2"></h1><p>Cucina di casa a <span data-c></span>. Il menu cambia ogni giorno.</p><div class="days" role="group" aria-label="Giorno"><button type="button" aria-pressed="true" data-o="0">Mar</button><button type="button" aria-pressed="false" data-o="1">Mer</button><button type="button" aria-pressed="false" data-o="2">Gio</button><button type="button" aria-pressed="false" data-o="3">Ven</button><button type="button" aria-pressed="false" data-o="4">Sab</button></div><div data-m aria-live="polite"></div></div></section>
+<section class="tb"><div><h2>Quanti siete a tavola?</h2><p>Pranzo dalle 12 alle 14:30, cena dalle 19 alle 22:30. Il lunedì siamo chiusi.</p><div class="st"><button data-less aria-label="Uno in meno">-</button><output></output><button data-more aria-label="Uno in più">+</button></div><button class="go" data-go>Riserva il tavolo</button></div><svg viewBox="-230 -230 460 460" aria-hidden="true"><g data-ch></g><circle r="128" fill="#FFFAEF"/><circle r="128" fill="none" stroke="#BE2020" stroke-width="10" stroke-dasharray="14 14"/><g data-pl></g><circle r="16" fill="#D9B45A"/></svg></section></main>
+<footer class="end"><span>In centro a <span data-c></span></span><button data-say="Qui parte la chiamata alla trattoria">Chiama la trattoria</button></footer>
+<script src="base.js"></script>
+<script>
+const f=$("[data-f]"),pl=$("[data-p]");const sp=(n,fn)=>{for(let i=0;i<n;i++){const a=i*2.4,R=Math.sqrt((i+.5)/n)*165;fn(300+Math.cos(a)*R,300+Math.sin(a)*R,i)}};
+const leaf=(x,y,r)=>S("path",{d:"M-24 0C-12 -17 12 -17 24 0C12 17 -12 17 -24 0Z",fill:"#3C8A45",transform:`translate(${x} ${y}) rotate(${r})`},f);
+const F=[()=>{S("circle",{cx:300,cy:300,r:178,fill:"#E9C878"},f);sp(46,(x,y,i)=>S("rect",{x:-44,y:-11,width:88,height:22,rx:4,fill:["#8A5A34","#9C6A40","#74492A"][i%3],transform:`translate(${x} ${y}) rotate(${rnd()*180})`},f));sp(13,(x,y)=>S("rect",{x:x-14,y:y-14,width:28,height:28,rx:6,fill:"#F1DC9C",transform:`rotate(${rnd()*60} ${x} ${y})`},f));sp(9,(x,y)=>S("path",{d:"M-34 0Q-18 -26 0 -6T34 0Q14 22 -34 0Z",fill:"#5F9A4B",transform:`translate(${x+16} ${y-12}) rotate(${rnd()*360})`},f))},
+()=>{S("path",{d:"M150 330C120 240 190 160 290 160S470 210 456 310S370 452 270 440S168 400 150 330Z",fill:"#C57B2A"},f);S("path",{d:"M164 326C140 246 204 176 292 174S452 218 440 306S362 432 272 424S180 390 164 326Z",fill:"#E2A147"},f);for(let i=0;i<70;i++){const a=rnd()*6.3,R=rnd()*118;S("circle",{cx:304+Math.cos(a)*R,cy:302+Math.sin(a)*R*.94,r:3+rnd()*5,fill:rnd()>.5?"#C57B2A":"#F3C67B"},f)}S("path",{d:"M176 220L96 152M96 152m-16 6a15 15 0 1 1 16 -20a15 15 0 1 1 12 22",stroke:"#F4E8D2","stroke-width":18,"stroke-linecap":"round",fill:"#F4E8D2"},f);S("path",{d:"M360 420A66 66 0 0 0 476 372Z",fill:"#F6D93B"},f);S("path",{d:"M368 414A56 56 0 0 0 466 374Z",fill:"#FFF3A6"},f);[[176,430,20],[206,452,-30],[150,398,70]].forEach(z=>leaf(...z))},
+()=>{S("path",{d:"M140 300C130 200 230 130 320 146S480 230 462 326S360 470 270 458S146 400 140 300Z",fill:"#C5331F"},f);sp(30,(x,y)=>{const g=S("g",{transform:`translate(${x} ${y}) rotate(${rnd()*180})`},f);S("ellipse",{rx:34,ry:23,fill:"#E8D09A"},g);S("ellipse",{cy:-4,rx:29,ry:16,fill:"#F8E9C2"},g);S("path",{d:"M-14 -14V10M0 -17V13M14 -14V10",stroke:"#E0C486","stroke-width":4},g)});sp(8,(x,y)=>S("circle",{cx:x+18,cy:y+8,r:15,fill:"#D8412A"},f));[[300,280,10],[326,300,70],[280,310,-50]].forEach(z=>leaf(...z))},
+()=>{S("circle",{cx:300,cy:300,r:166,fill:"#EBC873"},f);for(let i=0;i<26;i++)S("ellipse",{cx:300+rnd()*26-13,cy:300+rnd()*26-13,rx:30+i*5.3,ry:24+i*5.2,fill:"none",stroke:i%2?"#F7DF9C":"#DDB457","stroke-width":7,"stroke-dasharray":(180+rnd()*300)+" 14",transform:`rotate(${rnd()*360} 300 300)`},f);sp(9,(x,y,i)=>{const g=S("g",{transform:`translate(${x} ${y}) rotate(${rnd()*360})`},f);S("path",{d:"M-36 8C-34 -34 34 -34 36 8C16 22 -16 22 -36 8Z",fill:"#8E8276"},g);S("path",{d:"M-26 4C-24 -22 24 -22 26 4C12 14 -12 14 -26 4Z",fill:"#EDE6D8"},g);S("ellipse",{cy:0,rx:12,ry:7,fill:"#E59A56"},g)});sp(24,(x,y)=>S("circle",{cx:x,cy:y,r:4,fill:"#3C8A45"},f))},
+()=>{S("circle",{cx:300,cy:300,r:174,fill:"#E9A91F"},f);for(let i=0;i<420;i++){const a=rnd()*6.3,R=Math.sqrt(rnd())*166;S("ellipse",{cx:300+Math.cos(a)*R,cy:300+Math.sin(a)*R,rx:9,ry:5,fill:["#F7CB55","#F2BC3C","#FBDD86"][i%3],transform:`rotate(${rnd()*180} ${300+Math.cos(a)*R} ${300+Math.sin(a)*R})`},f)}sp(11,(x,y)=>{const g=S("g",{transform:`translate(${x} ${y}) rotate(${rnd()*180})`},f);S("rect",{x:-28,y:-17,width:56,height:34,rx:17,fill:"#8C3A22"},g);S("rect",{x:-22,y:-13,width:40,height:14,rx:7,fill:"#B4583A"},g)})}];
+const M=[[["Pizzoccheri","Verze, patate, burro e formaggio"],["Brasato con polenta","Cotto dalla sera prima"],["Torta di mele","Tiepida"]],[["Cotoletta con l'osso","Patate o insalata"],["Minestra di riso","Prezzemolo e patate"],["Budino al cioccolato","Fatto in casa"]],[["Gnocchi al pomodoro","Tirati a mano la mattina"],["Coniglio in umido","Olive e rosmarino"],["Crostata","Marmellata di albicocche"]],[["Spaghetti alle vongole","Solo il venerdì"],["Trota al forno","Mandorle e burro"],["Sorbetto al limone","Con la grappa, se vuoi"]],[["Risotto e luganega","Con lo zafferano"],["Arrosto della casa","Patate al forno"],["Tiramisù","Finisce presto"]]],m=$("[data-m]");let cur=0;
+const dish=i=>{f.textContent="";sd=11+i*7;F[i]()},menu=i=>{m.innerHTML=M[i].map((d,k)=>'<div class="dish" style="animation-delay:'+k*70+'ms"><b>'+d[0]+"</b>"+d[1]+"</div>").join("")};dish(0);menu(0);
+pick("[data-o]",b=>{const i=+b.dataset.o;if(i===cur)return;cur=i;menu(i);if(calm)return dish(i);pl.classList.add("out");setTimeout(()=>{dish(i);pl.classList.remove("out");pl.classList.add("pre");pl.getBoundingClientRect();pl.classList.remove("pre")},430)});
+let n=4;const tab=()=>{const c=$("[data-ch]"),p=$("[data-pl]");c.textContent=p.textContent="";for(let i=0;i<n;i++){const a=i*360/n;S("rect",{class:"ch",x:-34,y:-214,width:68,height:66,rx:16,fill:"#D9B45A"},S("g",{transform:`rotate(${a})`},c));S("circle",{cy:-86,r:26,fill:"#fff",stroke:"#1E5A3C","stroke-width":3,transform:`rotate(${a})`},p)}$("output").textContent=n+(n===1?" persona":" persone")};tab();
+$("[data-more]").onclick=()=>{if(n<8){n++;tab()}else say("Per tavoli più grandi conviene chiamare")};$("[data-less]").onclick=()=>{if(n>1){n--;tab()}};$("[data-go]").onclick=()=>say("Tavolo richiesto per "+n+". Arriva la conferma sul telefono.");
+</script>
+</body>
+</html>
